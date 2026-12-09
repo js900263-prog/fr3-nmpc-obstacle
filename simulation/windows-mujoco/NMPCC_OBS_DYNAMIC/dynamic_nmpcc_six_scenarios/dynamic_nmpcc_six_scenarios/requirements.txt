@@ -1,0 +1,5 @@
+# Prefer the existing working project virtual environment. No forced upgrades.
+numpy
+casadi
+mujoco
+matplotlib
